@@ -17,25 +17,17 @@
   <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/flowgram.ai-AI%20Workflow-blueviolet?style=flat-square" />
   <img src="https://img.shields.io/badge/AI%20Agent-Multi--Agent-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/Paddle-OCR-1f62c1?style=flat-square" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Total%20Stars-118-FFD93D?style=flat-square&logo=github&logoColor=white" alt="Total Stars" />
-  <img src="https://img.shields.io/github/followers/boommanpro?style=flat-square&label=Followers&logo=github&logoColor=white&color=4C8BF5" alt="Followers" />
-  <img src="https://img.shields.io/badge/Public%20Repos-76-2EA44F?style=flat-square&logo=github&logoColor=white" alt="Public Repos" />
-  <img src="https://img.shields.io/badge/Global%20Star%20Rank-%23182%2C346-FF6B6B?style=flat-square&logo=github&logoColor=white" alt="Global Star Rank" />
-</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=boommanpro&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Focus-AI%20Workflow%20%7C%20Multi--Agent-22d3ee?style=flat-square" alt="Focus" />
   <img src="https://img.shields.io/badge/Location-Beijing%20Chaoyang-a78bfa?style=flat-square" alt="Location" />
 </p>
 
 ---
 
-Java 老兵,现在在做 AI 工作流编排和多 Agent 协作的可视化工具。
+Engingeer,现在在做 AI 工作流编排和多 Agent 协作的可视化工具。
 相信复杂 AI 流程应该被设计、被编排、被复用——而不是每次重新对话一遍。
 
 ### 我在做什么
@@ -55,7 +47,7 @@ JSON / XML 可视化工具——数据多了之后,人眼需要画布。
 
 **可视化是 AI 落地的最后一公里。** Agent 在黑盒里跑,没人敢用。把每个节点、每次工具调用、每条 memory 摊开,信任才会发生。
 
-**Java 老兵在 AI 时代不缺位。** 工程化、稳定性、生产级——这些 AI 产品同样需要,而老程序员最懂。
+**Engingeer 在 AI 时代不缺位。** 工程化、稳定性、生产级——这些 AI 产品同样需要,而老程序员最懂。
 
 ### 一年的活动
 
