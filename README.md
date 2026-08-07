@@ -4,8 +4,6 @@
   <img src="./banner.png" alt="王启孟 · Boomman — AI Workflow Banner" width="100%" />
 </p>
 
-<h1 align="center">王启孟 · Boomman</h1>
-
 <p align="center">
   <em>把 AI 工作流画在画布上,而不是写在 prompt 里。</em>
 </p>
