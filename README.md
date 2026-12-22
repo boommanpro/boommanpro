@@ -37,7 +37,7 @@
 [phonetic-learning](https://github.com/boommanpro/phonetic-learning) · 英语音标学习网站
 [在线使用](https://boommanpro.github.io/phonetic-learning/)
 
-**更多**：[boardify](https://github.com/boommanpro/boardify) Agent 数据看板构建技能 · [tts-skill](https://github.com/boommanpro/tts-skill) 本地声音克隆 · [coding-balance](https://github.com/boommanpro/coding-balance) 方舟 Coding Plan 用量 · [monopane](https://github.com/boommanpro/monopane) 把代码仓库解析成文档画布 · [xml4u](https://github.com/boommanpro/xml4u) / [json4u](https://github.com/boommanpro/json4u) 结构化数据可视化
+**更多**：[boardify](https://github.com/boommanpro/boardify) Agent 数据看板构建技能 · [tts-skill](https://github.com/boommanpro/tts-skill) 本地声音克隆 · [coding-balance](https://github.com/boommanpro/coding-balance) Coding Plan 与 Venice 的 macOS 工作台 · [monopane](https://github.com/boommanpro/monopane) 把代码仓库解析成文档画布 · [xml4u](https://github.com/boommanpro/xml4u) / [json4u](https://github.com/boommanpro/json4u) 结构化数据可视化
 
 ### 我相信的几件事
 
