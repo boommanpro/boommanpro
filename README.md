@@ -28,13 +28,13 @@
 
 ### 我在做什么
 
-**[gaia-workflow-engine](https://github.com/boommanpro/gaia-workflow-engine)** · 把 AI 工作流搬上无限画布
+[gaia-workflow-engine](https://github.com/boommanpro/gaia-workflow-engine) · 把 AI 工作流搬上无限画布
 在无限画布上设计、测试、部署 AI 流程，无需写代码。结合 flowgram.ai 的能力与 Java 服务端，提供生产级工作流管理。
 
-**[halo-theme-boommanpro](https://github.com/boommanpro/halo-theme-boommanpro)** · 纸与墨风格的博客主题
-配套三个 Halo 插件：[技能展示](https://github.com/boommanpro/halo-plugin-skill-showcase)、[3D 旅程主页](https://github.com/boommanpro/halo-plugin-journey-home)、[HTML 项目预览](https://github.com/boommanpro/halo-plugin-html-preview)。演示站：[boommanpro.cn](https://boommanpro.cn/)
+[halo-theme-boommanpro](https://github.com/boommanpro/halo-theme-boommanpro) · 纸与墨风格的博客主题
+配套三个 Halo 插件：[技能展示](https://github.com/boommanpro/halo-plugin-skill-showcase)、[3D 旅程主页](https://github.com/boommanpro/halo-plugin-journey-home)、[HTML 项目预览](https://github.com/boommanpro/halo-plugin-html-preview)
 
-**[phonetic-learning](https://github.com/boommanpro/phonetic-learning)** · 英语音标学习网站
+[phonetic-learning](https://github.com/boommanpro/phonetic-learning) · 英语音标学习网站
 [在线使用](https://boommanpro.github.io/phonetic-learning/)
 
 **更多**：[boardify](https://github.com/boommanpro/boardify) Agent 数据看板构建技能 · [tts-skill](https://github.com/boommanpro/tts-skill) 本地声音克隆 · [coding-balance](https://github.com/boommanpro/coding-balance) 方舟 Coding Plan 用量 · [monopane](https://github.com/boommanpro/monopane) 把代码仓库解析成文档画布 · [xml4u](https://github.com/boommanpro/xml4u) / [json4u](https://github.com/boommanpro/json4u) 结构化数据可视化
