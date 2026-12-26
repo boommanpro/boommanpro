@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 500" width="1500" height="500" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">王启孟 boommanpro · AI Workflow Agent</title>
+  <desc id="bannerDesc">把 AI 工作流画在画布上，而不是写在 prompt 里。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcfcff"/>
+      <stop offset="1" stop-color="#f1f3fa"/>
+    </linearGradient>
+    <radialGradient id="washViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b7cf8" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#8b7cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washMint" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washSky" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gName" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f5be6"/>
+      <stop offset="1" stop-color="#9c8df8"/>
+    </linearGradient>
+    <linearGradient id="gHandle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#29b3e6"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="gStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b7cf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="haloViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b7cf8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8b7cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-40%" y="-60%" width="180%" height="240%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#6b7699" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <style>
+    text{font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC','Source Han Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;}
+    .title{font-size:76px;font-weight:600;}
+    .tName{fill:url(#gName);}
+    .tHandle{font-size:54px;font-weight:500;fill:url(#gHandle);letter-spacing:.5px;}
+    .subtitle{font-size:29px;font-weight:500;fill:#414a66;}
+    .hl{fill:#0d9488;font-weight:600;animation:hlPulse 3.6s ease-in-out infinite;}
+    .pill{fill:#ffffff;fill-opacity:0.78;stroke:#e2e6f2;stroke-width:1;filter:url(#cardShadow);}
+    .pillAccent{fill:#f0fdf9;stroke:#99e3d3;}
+    .pillText{font-size:19px;font-weight:500;fill:#4a5170;text-anchor:middle;}
+    .pillTextAccent{font-size:19px;font-weight:600;fill:#0d9488;text-anchor:middle;}
+    .dashMain{animation:dashFlow 9s linear infinite;}
+    .dashSlow{animation:dashFlow 14s linear infinite;}
+    .dashSlow2{animation:dashFlow 18s linear infinite reverse;}
+    .pulse{animation:pulseA 3.4s ease-in-out infinite;}
+    .drift{animation:driftA 7s ease-in-out infinite;}
+    .wash{animation:breatheA 10s ease-in-out infinite;}
+    .d1{animation-delay:-1s}.d2{animation-delay:-2s}.d3{animation-delay:-2.8s}.d4{animation-delay:-3.6s}
+    @keyframes dashFlow{to{stroke-dashoffset:-280px}}
+    @keyframes pulseA{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes driftA{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+    @keyframes breatheA{0%,100%{opacity:0.7}50%{opacity:1}}
+    @keyframes hlPulse{0%,100%{opacity:0.8}50%{opacity:1}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+
+  <!-- background -->
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <ellipse class="wash" cx="400" cy="230" rx="520" ry="300" fill="url(#washViolet)"/>
+  <ellipse cx="1120" cy="260" rx="300" ry="200" fill="url(#washMint)"/>
+  <ellipse cx="1290" cy="110" rx="260" ry="160" fill="url(#washSky)"/>
+
+  <!-- thin dashed ribbons -->
+  <path id="flowMain" d="M 96 352 C 250 425 430 448 615 392 C 800 338 930 305 1078 275 C 1180 254 1242 234 1318 204" fill="none" stroke="#b7aed6" stroke-width="1.6" stroke-dasharray="10 14" stroke-linecap="round" opacity="0.55" class="dashMain"/>
+  <path id="flowC" d="M 1120 268 C 1240 262 1360 230 1428 170" fill="none" stroke="#b7aed6" stroke-width="1.8" stroke-dasharray="2 16" stroke-linecap="round" opacity="0.5" class="dashSlow"/>
+  <path id="flowB" d="M 94 150 C 210 116 330 110 452 128" fill="none" stroke="#b7aed6" stroke-width="1.8" stroke-dasharray="2 16" stroke-linecap="round" opacity="0.45" class="dashSlow2"/>
+
+  <!-- comets travelling along the workflow -->
+  <g>
+    <circle r="9" fill="url(#haloTeal)"/>
+    <circle r="3.5" fill="#14b8a6"/>
+    <animateMotion dur="14s" repeatCount="indefinite"><mpath xlink:href="#flowMain" href="#flowMain"/></animateMotion>
+  </g>
+  <g>
+    <circle r="8" fill="url(#haloViolet)"/>
+    <circle r="3" fill="#9c8df8"/>
+    <animateMotion dur="20s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#flowMain" href="#flowMain"/></animateMotion>
+  </g>
+
+  <!-- soft nodes on the flow -->
+  <g class="pulse">
+    <circle cx="96" cy="150" r="11" fill="url(#haloViolet)"/><circle cx="96" cy="150" r="4.5" fill="#a99df0"/>
+  </g>
+  <g class="pulse d1">
+    <circle cx="100" cy="352" r="12" fill="url(#haloCyan)"/><circle cx="100" cy="352" r="4" fill="#38bdf8"/>
+  </g>
+  <g class="pulse d2">
+    <circle cx="935" cy="306" r="11" fill="url(#haloViolet)"/><circle cx="935" cy="306" r="4" fill="#b1a5f4"/>
+  </g>
+  <g class="pulse d3">
+    <circle cx="1078" cy="275" r="18" fill="url(#haloTeal)"/><circle cx="1078" cy="275" r="6" fill="#2dd4bf"/>
+  </g>
+  <g class="pulse d4">
+    <circle cx="1428" cy="170" r="11" fill="url(#haloViolet)"/><circle cx="1428" cy="170" r="4.5" fill="#a99df0"/>
+  </g>
+
+  <!-- tiny drifting particles -->
+  <circle class="drift d2" cx="300" cy="76" r="2.5" fill="#b9c2e0" opacity="0.8"/>
+  <circle class="drift d1" cx="726" cy="100" r="3" fill="#a7b0d6" opacity="0.8"/>
+  <circle class="drift d3" cx="398" cy="428" r="2" fill="#7dd3c8" opacity="0.75"/>
+  <circle class="drift d4" cx="1272" cy="402" r="2.5" fill="#b9c2e0" opacity="0.7"/>
+  <circle class="drift d2" cx="806" cy="446" r="2" fill="#b9c2e0" opacity="0.6"/>
+  <circle class="drift d1" cx="1360" cy="420" r="2" fill="#a7b0d6" opacity="0.55"/>
+
+  <!-- title -->
+  <text class="title" x="120" y="238"><tspan class="tName">王启孟</tspan><tspan class="tHandle" dx="14">boommanpro</tspan></text>
+
+  <!-- subtitle -->
+  <text class="subtitle" x="120" y="296">把 <tspan class="hl">AI 工作流</tspan> 画在画布上,而不是写在 prompt 里。</text>
+
+  <!-- tag pills -->
+  <rect class="pill" x="120" y="322" width="210" height="40" rx="20"/>
+  <text class="pillText" x="225" y="349">AI Workflow Engine</text>
+  <rect class="pill pillAccent" x="346" y="322" width="146" height="40" rx="20"/>
+  <text class="pillTextAccent" x="419" y="349">Multi-Agent</text>
+  <rect class="pill" x="508" y="322" width="164" height="40" rx="20"/>
+  <text class="pillText" x="590" y="349">Visualization</text>
+  <rect class="pill" x="688" y="322" width="244" height="40" rx="20"/>
+  <text class="pillText" x="810" y="349">Java · TypeScript · Go</text>
+</svg>

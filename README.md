@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="王启孟 · Boomman — AI Workflow Banner" width="100%" />
+  <img src="./banner.svg" alt="王启孟 · Boomman — AI Workflow Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 [phonetic-learning](https://github.com/boommanpro/phonetic-learning) · 英语音标学习网站
 [在线使用](https://boommanpro.github.io/phonetic-learning/)
 
-**更多**：[boardify](https://github.com/boommanpro/boardify) Agent 数据看板构建技能 · [tts-skill](https://github.com/boommanpro/tts-skill) 本地声音克隆 · [coding-balance](https://github.com/boommanpro/coding-balance) Coding Plan 与 Venice 的 macOS 工作台 · [monopane](https://github.com/boommanpro/monopane) 把代码仓库解析成文档画布 · [xml4u](https://github.com/boommanpro/xml4u) / [json4u](https://github.com/boommanpro/json4u) 结构化数据可视化
+**更多**：[xml4u](https://github.com/boommanpro/xml4u) / [json4u](https://github.com/boommanpro/json4u) 结构化数据可视化 · [boardify](https://github.com/boommanpro/boardify) 通过数据构建看板技能 · [tts-skill](https://github.com/boommanpro/tts-skill) 定制化你的声音，自媒体必备 · [monopane](https://github.com/boommanpro/monopane) 把代码仓库解析成文档画布 · [coding-balance](https://github.com/boommanpro/coding-balance) 各种 Token Plan / API 使用工作台，支持网关、重试、生图等多种能力
 
 ### 我相信的几件事
 
@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  <sub>下一个项目：让 AI Agent 自己画工作流。</sub>
+  <sub>下一个项目：让 AI 像空气一样：感觉不到，却离不开。</sub>
 </p>
